@@ -1,0 +1,178 @@
+{
+  "business": {
+    "name": "KESL Engineering & Constructions",
+    "shortName": "KESL",
+    "phone": "+916371159451",
+    "whatsapp": "+916371159451"
+  },
+  "imageConfig": {
+    "placeholder": "uploads/kdv/3.jpg",
+    "endpoint": "list-images.php"
+  },
+  "features": {
+    "showSoldByDefault": true,
+    "soldBadgeText": "SOLD",
+    "soldCtaText": "See similar available plots →"
+  },
+  "office": {
+    "id": "office",
+    "title": "KESL Head Office",
+    "subtitle": "Engineering & Constructions",
+    "lat": 20.28629357455306,
+    "lng": 85.82857052542738,
+    "address": "Plot No : 553/1333, Infront of Sunadei Temple, Nicco Park Rd, Nayapalli, Bhubaneswar, Odisha 751012",
+    "phone": "+916371159451",
+    "whatsapp": "+916371159451",
+    "email": "keslengineering@gmail.com",
+    "hours": "Mon – Sat · 9:30 AM – 7:00 PM",
+    "description": "Visit our head office for project walkthroughs, site visits, and documentation. Free parking available for visitors. Please call ahead to schedule a meeting with our sales team.",
+    "folder": "uploads/office",
+    "color": "#0a3d62",
+    "amenities": [
+      {
+        "name": "Kalinga Stadium",
+        "emoji": "🏒",
+        "lat": 20.287953671433563,
+        "lng": 85.8240951802492
+      },
+      {
+        "name": "Kalinga Stadium Squre",
+        "emoji": "🚦",
+        "lat": 20.28557836096813,
+        "lng": 85.82672195689159
+      },
+      {
+        "name": "Niccopark Squre",
+        "emoji": "🚦",
+        "lat": 20.286493337564337,
+        "lng": 85.83472120830558
+      }
+    ],
+    "images": [
+      "uploads/office/3.jpg",
+      "uploads/office/2.jpg",
+      "uploads/office/5.jpg",
+      "uploads/office/6.jpg",
+      "uploads/office/7.jpg",
+      "uploads/office/4.jpg",
+      "uploads/office/1.jpg"
+    ]
+  },
+  "properties": [
+    {
+      "id": "kdc",
+      "type": "plot",
+      "title": "Residential Plot in Sundarpada",
+      "price": "₹ 999",
+      "priceValue": 4995000,
+      "area": "5,000 sq.ft.",
+      "areaValue": 5000,
+      "status": "available",
+      "approval": "BDA Approved",
+      "lat": 20.14353110408294,
+      "lng": 85.77812687928277,
+      "address": "Benabilli, Sundarpada, near Aditya Birla School",
+      "description": "Premium Gated Socity in Sundarpada",
+      "folder": "uploads/kdc",
+      "dimensions": "Min: 30ft x 40ft",
+      "plotType": "Residential",
+      "ownership": "Freehold",
+      "roadWidth": "25 ft",
+      "possession": "Immediate",
+      "registrationStatus": "Ready for registration",
+      "waterSource": "Borewell",
+      "electricity": "Only Poll Installed",
+      "drainage": "Closed drainage",
+      "cornerPlot": "Flexible",
+      "boundaryWall": "Yes",
+      "amenities": [
+        {
+          "name": "XIM University",
+          "emoji": "🏫",
+          "lat": 20.158195603167087,
+          "lng": 85.76271091902154
+        },
+        {
+          "name": "Aditya Birla School",
+          "emoji": "🏫",
+          "lat": 20.15605704962828,
+          "lng": 85.76774124794535
+        },
+        {
+          "name": "Odisha Engineering College",
+          "emoji": "🏫",
+          "lat": 20.16661199625639,
+          "lng": 85.76778280372099
+        },
+        {
+          "name": "Shree Jagannath Temple",
+          "emoji": "🚩",
+          "lat": 20.17399656912996,
+          "lng": 85.79196133404227
+        }
+      ],
+      "images": [
+        "uploads/kdc/3.jpg",
+        "uploads/kdc/4.jpg",
+        "uploads/kdc/2.jpg",
+        "uploads/kdc/1.jpg"
+      ]
+    },
+    {
+      "id": "kdv",
+      "type": "plot",
+      "title": "Residential Plot in Gudia Pokhari",
+      "price": "₹ 2000",
+      "priceValue": 10000000,
+      "area": "5,000 sq.ft.",
+      "areaValue": 5000,
+      "status": "available",
+      "approval": "BDA Approved",
+      "lat": 20.165301700007337,
+      "lng": 85.83981138584177,
+      "address": "Gudia Pokhari",
+      "description": "Premium Gated Socity in Gudia Pokhari",
+      "folder": "uploads/kdv",
+      "dimensions": "Min: 30ft x 40ft",
+      "plotType": "Residential",
+      "ownership": "Freehold",
+      "roadWidth": "25 ft",
+      "possession": "Immediate",
+      "registrationStatus": "Ready for registration",
+      "waterSource": "Borewell",
+      "electricity": "Only Poll Installed",
+      "drainage": "Closed drainage",
+      "cornerPlot": "Yes",
+      "boundaryWall": "Yes",
+      "amenities": [
+        {
+          "name": "Krupajal Engineering College",
+          "emoji": "🏫",
+          "lat": 20.176387885692794,
+          "lng": 85.8571575479567
+        },
+        {
+          "name": "Cuttack - Puri Road",
+          "emoji": "🏫",
+          "lat": 20.159224076560445,
+          "lng": 85.84738823191401
+        },
+        {
+          "name": "Bhubaneswar Airport",
+          "emoji": "🏫",
+          "lat": 20.252362287425736,
+          "lng": 85.81468736888066
+        }
+      ],
+      "images": [
+        "uploads/kdv/7.jpg",
+        "uploads/kdv/5.jpg",
+        "uploads/kdv/6.jpg",
+        "uploads/kdv/4.jpg",
+        "uploads/kdv/3.jpg",
+        "uploads/kdv/8.jpg",
+        "uploads/kdv/1.jpg"
+      ]
+    }
+  ]
+}
